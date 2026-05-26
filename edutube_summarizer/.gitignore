@@ -1,0 +1,9 @@
+# Python cache
+__pycache__/
+
+# Database files (if you are using local SQLite)
+*.db
+*.sqlite3
+
+# Environment variables (where you hide SQL passwords)
+.env
